@@ -1,0 +1,15 @@
+[server]
+maxUploadSize = 50
+headless = true
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#12806F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF4F2"
+textColor = "#1C2B2A"
+font = "sans serif"
